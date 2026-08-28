@@ -34,7 +34,7 @@ Core Applications & APIs:
 
 AI & Developer Tools:
 
-- [`ProntoAI`](https://github.com/ebl4/ProntoAI) – .NET backend MVP prototype with minimal endpoints for audio upload, transcription, and SOAP-format medical record generation using LLM and Azure Speech-to-Text.
+- [`ProntuAI`](https://github.com/ebl4/ProntuAI) – .NET backend MVP prototype with minimal endpoints for audio upload, transcription, and SOAP-format medical record generation using LLM and Azure Speech-to-Text.
 
 ---
 
