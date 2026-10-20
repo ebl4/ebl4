@@ -34,6 +34,7 @@ Core Applications & APIs:
 
 AI & Developer Tools:
 
+- [`Financial Analyst`](https://github.com/ebl4/financialanalyst) – Smart financial analysis workspace with AI agents that turn financial reports into cited insights and recommendations — with human approval for sensitive decisions - using React, TypeScript, Python, FastAPI, LangGraph, and PostgreSQL with pgvector.
 - [`ProntuAI`](https://github.com/ebl4/ProntuAI) – .NET 10 backend MVP prototype with minimal endpoints for audio upload, transcription, and SOAP-format medical record generation using LLM and Azure Speech-to-Text.
 
 ---
@@ -76,6 +77,7 @@ Aplicações Principais & APIs:
 
 IA & Ferramentas de Desenvolvimento:
 
+- [`Financial Analyst`](https://github.com/ebl4/financialanalyst) – Plataforma inteligente de análise financeira que transforma relatórios em insights e recomendações com fontes verificáveis — com aprovação humana para decisões sensíveis — usando React, TypeScript, Python, FastAPI, LangGraph e PostgreSQL com pgvector.
 - [`ProntuAI`](https://github.com/ebl4/ProntuAI) – Protótipo de backend .NET 10 (MVP) com endpoints mínimos para upload de áudio, transcrição e geração de registros médicos no formato SOAP, utilizando LLM e Azure Speech-to-Text
 
 ---
